@@ -18,6 +18,7 @@ res = stream.str();
 //构造函数
 string str：生成空字符串
 string s(str)：生成字符串为str的复制品
+string s(num ,c)：生成num个c字符的字符串
 string s(str, strbegin,strlen)：将字符串str中从下标strbegin开始、长度为strlen的部分作为字符串初值
 //子串的处理
 str.substr(pos,len);
